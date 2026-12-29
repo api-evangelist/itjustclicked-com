@@ -1,0 +1,29 @@
+aid: itjustclicked-com
+name: itjustclicked
+description: 'itjustclicked is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/itjustclicked-com/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-29'
+modified: '2026-12-29'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://itjustclicked.com/
+- type: Documentation
+  url: https://itjustclicked.com/developers
+x-submission-notes: OWNER SUBMISSION. Open JSON API of software and agency shortlists, no key. OpenAPI
+  https://itjustclicked.com/openapi.json; MCP https://itjustclicked.com/api/mcp; agent card /.well-known/agent-card.json;
+  llms.txt. Site sells featured spots.
+x-submission-probe: 'probed 2026-12-29: OpenAPI 3.1.0, 4 paths; MCP initialize 200; invented path 404'
